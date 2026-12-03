@@ -65,9 +65,9 @@ Chief Architect at FINOS — open standards, developer platforms, and hands-on e
 - In daily use for all the diagrams in Risk-First.
 - [GitHub Organisation](https://github.com/kite9-org)
 
-## [Standard Cucumber Steps](https://github.com/robmoffat/standard-cucumber-steps)
+## [Cucumber Testing Steps](https://github.com/finos/cucumber-testing-steps)
 
-*Reusable Cucumber step definitions across Java, TypeScript, Go, and C#*
+*Reusable Cucumber step definitions across Java, TypeScript, Go, and C# — now a FINOS project*
 
 - Shared generic steps for property-based BDD — published to npm, Maven Central, and pkg.go.dev.
 - Used in FINOS projects including FDC3, CCC and the FDC3 Java Api.
@@ -101,6 +101,9 @@ Selected conference talks, workshops, and panels.
 
 | Session | Event | Watch |
 |---|---|---|
+| Who’s in Control: Governing AI Agents with FDC3 and Fluxnova | OSFF New York, Nov 2026 | [Video](https://www.finos.org/osff-new-york-2026-videos#who-s-in-control-governing-ai-agents-with-fdc3-and-fluxnova) |
+| FINOS Project Announcements, Featuring Special Guests | OSFF New York, Nov 2026 | [Video](https://www.finos.org/osff-new-york-2026-videos#finos-project-announcements-featuring-special-guests) |
+| The Border Is Porous: What Open Source and InnerSource Can Learn from Each Other | OSFF New York, Nov 2026 | [Video](https://www.finos.org/osff-new-york-2026-videos#the-border-is-porous-what-open-source-and-innersource-can-learn-from-each-other) |
 | Risk-First Software Development (closing keynote) | XT25, Jun 2025 | [YouTube](https://www.youtube.com/watch?v=R7V1I-l0rrg) |
 | Open Standards and the Connective Tissue of Financial Services | OSFF London, Jun 2025 | [YouTube](https://www.youtube.com/watch?v=YscC8k1XzSU) |
 | Unlocking Open Source Contribution in Finance | State of Open Con, Feb 2024 | [YouTube](https://www.youtube.com/watch?v=7CZrDFnDcas) |
